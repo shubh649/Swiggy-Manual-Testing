@@ -1,0 +1,17 @@
+﻿Swiggy Bug Reports,,,,,,,,,,
+Column1,Column2,Column3,Column4,Column5,Column6,Column7,Column8,Column9,,
+Bug ID,Module,Test Title,Severity,Priority,Steps to reproduse,Expected result,Actual result,Status,,
+BUG_SG_LOGIN_001 ,Login, No error shown when invalid mobile number entered,Medium,High, 1. Open Swiggy login page. 2. Enter invalid number 1234567890. 3. Click Login/Request OTP. 4. Observe response.,"System should display ""Invalid mobile number..."" and not proceed to OTP.", No error displayed; system proceeds/confuses user.,New,,
+BUG_SG_LOGIN_001 ,Login,Wrong error message displayed for invalid OTP,Medium,Medium,"1. Enter valid mobile number
+2. Enter incorrect OTP
+3. Click Verify OTP",System should show “Invalid OTP. Please try again,Shows “Something went wrong”,New,,
+BUG_SG_SEARCH_001,Search,Search results show irrelevant items for valid keyword,Medium,Medium,"1. Search “Pizza” from home
+2. Observe results",Should show pizza-related restaurants only,Shows bakery/ice cream/unrelated results,New,,
+BUG_SG_CART_001,Cart,Cart total not updated after item removal,High,High,"1. Add two items to cart
+2. Remove one item
+3. Check total",Total should reduce after deleting item,Total remains same,New,,
+BUG_SG_CART_002,Cart,Quantity button not responding properly,Medium,Medium,"1. Add any item to cart
+2. Click + or - to update quantity",Quantity should update immediately & total should recalculate,Quantity updates slowly or not at all,New,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,

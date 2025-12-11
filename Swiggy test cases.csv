@@ -1,0 +1,50 @@
+﻿Swiggy Test Case,,,,,,,,,
+Test Case ID,Module,Test Scenario,pre-condition,test step,test data,expected result,Actual result,status ,priority
+TC_SG_LOGIN_001,Login,Verify login with valid mobile number and valid otp,User   on login page,"1.open login page
+2.Enter valid mobile number
+3.Enter valid password
+4.click on login button","1. valid mobile number
+1234567890
+2. valid otp
+123456",logged in saucerful,system shows logged in successful,pending,High
+TC_SG_LOGIN_002,Login,Verify login with invalid mobile number,User on login page,"1.open login page
+2.Enter invalid mobile number
+3.click on login button","
+1. invalid mobile number
+05624015316",not register required registration,system shows invalid number,pending,High
+TC_SG_LOGIN_003,Login,Verify login with valid mobile number and invalid otp,User   on login page,"1.open login page
+2.Enter valid mobile number
+3.Enter Invalid otp
+4.click on login button","1.valid mobile number
+1234567890
+2. invalid otp
+012545",Enter valid otp,Invalid otp please try again,pending,High
+TC_SG_LOGIN_004,Login,Verify login with empty mobile number,User   on login page,"1.open login page
+2.empty mobile number box
+3.click on login button",1. Empty mobile number box,Enter Mobile number,Enter your mobile number,pending,High
+TC_SG_LOGIN_005,Login,Verify login with valid mobile number and empty otp,User  on login page,"1.open login page
+2.Enter valid mobile number
+3.Empty otp box
+4.click on login button","1.valid mobile number
+1234567890
+2. Empty otp box",Enter valid otp,Enter valid otp,pending,High
+TC_SG_SEARCH_001,Search,Verify search a valid product,User  on search page,"1.Open swiggy 
+2.click on search
+3.Type burger
+4.press enter",Burger,system shows burgers,system shows burgers,pending,High
+TC_SG_SEARCH_002,Search,Verify search invalid or irrelevant product,User on search  page,"1.Open swiggy 
+2.click on search
+3.Type bike
+4.press enter",Bike,system shows this product is  not available ,system shows bike name related food product,pending,low
+TC_SG_SEARCH_003,Search,verify search by multiple product,User on search page,"1.Open swiggy 
+2.click on search
+3.Type burger, kfc, pizza
+4.press enter","Burger, kfc, pizza","system shows burgers,kfc ,pizza","system shows burgers, kfc, pizza",pending,low
+TC_SG_SEARCH_004,Search,"verify search category product (veg,  nonveg)",User on search page,"1.Open swiggy 
+2.click on search
+3.Type veg
+4.press enter",Veg,system shows veg items,system shows veg items,pending,high
+TC_SG_SEARCH_005,Search,verify search with offers,User on search page,"1.Open swiggy 
+2.click on search
+3.Type offers
+4.press enter",Offers,system shows offers,system shows offers,pending,medium

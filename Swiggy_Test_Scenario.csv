@@ -1,0 +1,20 @@
+﻿Swiggy Test Scenario,,,,
+Column1,Column2,Column3,Column4,Column5
+Scenario id,Module,Test Scenario,Description,Priority
+TS_SG_LOGIN_001,Login,Verify login with valid mobile number and valid otp,Ensure register user can log in successful with valid mobile number and valid otp,High
+TS_SG_LOGIN_002,Login,Verify login with invalid mobile number,Check System behaviour when incorrect or unregistered mobile number enter,High
+TS_SG_LOGIN_003,Login,Verify login with valid mobile number and invalid otp,Check System behaviour valid mobile number enter and invalid otp enter,High
+TS_SG_LOGIN_004,Login,Verify login with empty mobile number,Check System behaviour with empty mobile number,High
+TS_SG_LOGIN_005,Login,Verify login with valid mobile number and empty otp,Check system behaviour with valid mobile number and invalid otp,High
+TS_SG_SEARCH_001,Search,Verify search a valid product,check system by searching a valid product,Medium
+TS_SG_SEARCH_002,Search,Verify search invalid or irrelevant product,check system by searching invalid or irrelevant product,Low
+TS_SG_SEARCH_003,Search,verify search by multiple product,check system by searching by multiple product,Medium
+TS_SG_SEARCH_004,Search,"verify search category product (veg,  nonveg)",check system by searching category product veg nonveg,High
+TS_SG_SEARCH_005,Search,verify search with offers,check system by searching with offers,Medium
+TS_SG_CART_001,Cart,Verify add item in cart,check user should add item in cart successful,High
+TS_SG_CART_002,Cart,verify delete item from cart,check user should delete item from cart successful,High
+TS_SG_CART_003,Cart,verify add multiple item in cart,check user should add multiple item in cart successful,Medium
+TS_SG_CART_004,Cart,verify total amount of multiple item,check user should total of multiple item successful,Medium
+TS_SG_CART_005,Cart,verify discount added in valid cart item,check user should get discount on added item in cart,Medium
+,,,,
+,,,,
